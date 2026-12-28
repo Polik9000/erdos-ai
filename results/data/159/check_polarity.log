@@ -1,0 +1,7 @@
+q=2 N=7 C4-free=True set independent, size 3=True brute-force alpha=3 OK
+q=3 N=13 C4-free=True set independent, size 5=True brute-force alpha=5 OK
+q=5 N=31 C4-free=True set independent, size 10=True brute-force alpha=10 OK
+q=7 N=57 C4-free=True set independent, size 15=True brute-force alpha=15 OK
+q=11 N=133 C4-free=True set independent, size 29=True (optimality only from CP-SAT: status OPTIMAL, bound 29) OK
+q=13 N=183 C4-free=True set independent, size 38=True (optimality only from CP-SAT: status FEASIBLE, bound 44) OK
+ALL OK

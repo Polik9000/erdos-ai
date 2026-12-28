@@ -2,3 +2,6 @@
 3 13 24 OPTIMAL 5 5 0.6275 0.0
 5 31 90 OPTIMAL 10 10 0.6705 0.0
 7 57 224 OPTIMAL 15 15 0.6698 0.0
+11 133 792 OPTIMAL 29 29 0.6886 215.4
+13 183 1274 FEASIBLE 38 44 0.6983 1800.1
+(q=17 run stopped by me after q=13 hit the 1800 s limit without proving optimality)
