@@ -1,34 +1,50 @@
-# Report z bezobslužného běhu (2026-12-28)
+# Report z bezobslužného běhu (2026-12-28, kolo 2)
 
 > Nic z tohoto repa není ověřený důkaz, dokud to nepotvrdí Lean nebo člověk.
-> Kde píšu „Lean důkaz", jde o důkaz třetí strany. Důkaz #588 (a z něj #101) jsem 2026-12-28 sám přestavěl a zkontroloval nástrojem `lake comparator`. Ostatní jsem nestavěl.
+> Kde píšu „Lean důkaz", jde o důkaz třetí strany, pokud neuvádím jinak. Důkaz #588 (a z něj #101) jsem sám přestavěl a zkontroloval nástrojem `lake comparator`.
+> Vlastní Lean soubory jsou dva: odvození #101 z #588 a lemma o dosažitelnosti u #1052.
 
 ## Metrika
 
-**Problémy s výsledkem: 2 ze 6** (oba „nalezen zdroj řešení").
+**Problémy s výsledkem: 2 ze 6** (#588, #101: nalezen zdroj řešení, ověřeno Leanem a comparatorem).
 Navíc 1 problém je částečně vyřešený v literatuře (#634, prvočíselný případ).
-Ověřený protipříklad: 0. Vlastní důkaz s kontrolovanými kroky: 0.
+Ověřený protipříklad: 0. Vlastní důkaz s kontrolovanými kroky: 0 celých problémů. Mám jedno pomocné lemma v Lean (#1052).
 
-| Problém | Stav | Výsledek | Typ výsledku |
-|---|---|---|---|
-| [#588](results/588.md) | výsledek | kladně pro každé $k\ge4$: Lean důkaz (PALOMAR-2026-12-18-000143), mnou přestavěn, Comparator OK | zdroj řešení (Lean, třetí strana, ověřeno) |
-| [#101](results/101.md) | výsledek | případ $k=4$ důkazu #588, znění z Formal Conjectures odvozeno v Lean; také Lean důkaz Epoch Research | zdroj řešení (Lean, třetí strana, ověřeno) |
-| [#634](results/634.md) | částečně | prvočísla vyřešena: $p$ jde ⇔ $p=2,3$ nebo $p\equiv1\pmod 4$; **19 nejde** (Beeson–Roşu, arXiv:2607.23453 v4, Lean podle autorů). Složená $n$ otevřená | zdroj řešení podotázky |
-| [#1052](results/1052.md) | zkoušeno | otevřené. Vlastní výpočet: šesté UPN má prvomocninnou složku $>10^{10}$ | dílčí výpočet |
-| [#99](results/99.md) | zkoušeno | otevřené. Lean dílčí výsledek (Stewart): konečně mnoho optim ⇒ ano. Numerika $n\le40$: od $n\ge10$ vždy jednotkový trojúhelník | dílčí literatura + numerika |
-| [#159](results/159.md) | zkoušeno | otevřené (Radziszowski DS1.18, 04/2026: „no such proof is known") | — |
+| Problém | Stav | Výsledek | Typ výsledku | Pokusy |
+|---|---|---|---|---|
+| [#588](results/588.md) | výsledek | kladně pro každé $k\ge4$: Lean důkaz (PALOMAR-2026-12-18-000143), mnou přestavěn, Comparator OK | ověřeno cizí řešení (Lean) | — |
+| [#101](results/101.md) | výsledek | případ $k=4$ důkazu #588, znění z Formal Conjectures odvozeno v Lean | ověřeno cizí řešení (Lean) | — |
+| [#634](results/634.md) | částečně | prvočísla: $p$ jde ⇔ $p=2,3$ nebo $p\equiv1\pmod 4$; **19 nejde** (Beeson–Roşu v4, Lean). Build jejich Lean knihovny běží, viz níže. Složená $n$ otevřená. Dva cizí repozitáře se složenými $n$ jsou neověřené. | zdroj řešení podotázky | jen build (podle zadání) |
+| [#1052](results/1052.md) | zkoušeno | otevřené. Šesté UPN, pokud existuje, má prvomocninnou složku $>10^{11}$. Lemma, na kterém hledání stojí, je v Lean. | dílčí výpočet | 5/5 |
+| [#99](results/99.md) | zkoušeno | otevřené. Lean dílčí výsledek (Stewart, Palomar): konečně mnoho optim ⇒ ano. Ověření comparatorem čeká na konec buildu #634 (paměť). | dílčí literatura + numerika | 3 |
+| [#159](results/159.md) | zkoušeno | otevřené, **nikdo nic nemá**. Polaritní grafy ($q\le13$) mají $\alpha\approx0.8N^{3/4}$, takže protipříklad nejsou. | — | 4 |
 
-Všech šest problémů je zkoušeno. Na žádný jsem nepotřeboval všech 5 pokusů. U #159 a #99 další pokus nedává smysl, protože asymptotické tvrzení konečný výpočet nerozhodne. Končím proto podle pravidla o stagnaci.
+## Kolo 2 (2026-12-28): co přibylo
 
-## Co je nové oproti tomu, co jsem našel
+1. **Rešerše pro #99, #159, #1052**: Formal Conjectures na HEAD `017f9f7` (28. 12. 2026), celý registr Palomar (4677 záznamů do 25. 12. 2026), dvě dávky dotazů na arXiv API, stránky problémů a fórum.
+   - Nový skript [scripts/registry/palomar_erdos_index.py](scripts/registry/palomar_erdos_index.py) indexuje záznamy Palomaru podle čísla problému.
+   - Index: [results/data/registry/](results/data/registry/), 904 odkazů, 560 problémů.
+   - Výsledky arXiv: [results/data/lit/arxiv_2026-12-28.md](results/data/lit/arxiv_2026-12-28.md).
+   - Řešení žádného z těchto tří problémů jsem nenašel. Tabulka „kde nikdo nic nemá" je v [STATUS.md](STATUS.md).
+2. **#1052**:
+   - Aritmetické jádro lemmatu o dosažitelnosti je dokázané v Lean ([scripts/1052/ReachLemma.lean](scripts/1052/ReachLemma.lean)), jen se standardními axiomy.
+   - Hledání jsem přepsal do C. Pro $10^8$, $10^9$ a $10^{10}$ dává přesně stejné stromy jako Python (počet uzlů pro každé $a$).
+   - Rozšířil jsem ho na $10^{11}$: 10 mld. uzlů, 26 min, nic nového.
+3. **#159**: přesná nezávislost polaritních grafů $ER_q$ pro $q\le11$ (CP-SAT) a meze pro $q=13$. Data potvrdil nezávislý skript v čistém Pythonu.
+4. **NEXT.md**: 6 dalších problémů (#1055, #1073, #693, #463, #1203, #680), které jsou otevřené, formalizované, bez diskuse a bez záznamu v Palomaru. Kandidáty vybral skript [scripts/registry/select_next.py](scripts/registry/select_next.py), pak jsem je zkontroloval ručně.
+5. **#634**: build Lean knihovny Beeson–Roşu (`mjbeeson/TriangleTilingPrimeLean`, Lean 4.30.0, cílová knihovna `TriangleTilingLaczkovich` asi s 1180 vlastními moduly).
+   - Na 4 jádrech a 16 GB RAM některé moduly potřebují víc paměti, než stroj dá při paralelním buildu. Jádro je zabíjí (exit 137).
+   - Postup: paralelní build, zabité moduly se pak staví samostatně ([scripts/lean/lakeguard2.py](scripts/lean/lakeguard2.py)).
+   - Stav: běží.
 
-1. **#1052:** úplné prohledávání „boxu složek" nezávislou metodou (DFS od semene $2^a+1$). Úplnost se opírá o krátké lemma o dosažitelnosti (textový důkaz v results/1052.md, **návrh, čeká na člověka**).
-   Do $B=10^7$ souhlasí s vlastní implementací CP-SAT modelu bez lemmatu a s publikovaným výpočtem na erdosproblemaday.com. Rozšířeno na $B=10^{10}$ (918 mil. uzlů, 43 min).
-   Vedlejší nález: v arXiv:2605.20475 (Prop. 1) je chybný krok $p-1\mid p^e+1$. Přepočítáno, totéž hlásí erdosproblemaday.com.
-2. **#99:** numerické optimum pro $n\le40$ reprodukuje všechna mně známá přesná $D(n)$ ($n=4..13$) na 9 číslic včetně počtu jednotkových trojúhelníků (10, 12, 13). Bez jednotkového trojúhelníku vyšla jen $n=4,5,6,8,9$.
-3. **#634:** přesnou aritmetikou jsem zkontroloval tabulku 4 z Beeson–Roşu (square-free rozřezání 143, 330, 4830): úhly i poměr ploch sedí.
-4. **#159:** erdosproblems.com uvádí slabší dolní mez (Spencer 1977) než DS1 (Bohman–Keevash 2010, $\Omega(n^{3/2}/\log n)$).
-5. **Stav v `data/problems.yaml` zaostává:** #101 tam má `open / unformalized` (2025-08-31), přestože existují Lean důkazy z prosince 2026.
+## Kolo 1: co je nové oproti tomu, co jsem našel
+
+1. **#1052:** úplné prohledávání „boxu složek" vlastní metodou (DFS od semene $2^a+1$). Do $B=10^7$ souhlasí s vlastním CP-SAT modelem bez lemmatu.
+   Vedlejší nález: v arXiv:2605.20475 (Prop. 1) je chybný krok $p-1\mid p^e+1$. Totéž hlásí erdosproblemaday.com.
+2. **#99:** numerické optimum pro $n\le40$ reprodukuje všechna mně známá přesná $D(n)$ ($n=4..13$) na 9 číslic, včetně počtu jednotkových trojúhelníků (10, 12, 13).
+3. **#634:** přesnou aritmetikou jsem zkontroloval tabulku 4 z Beeson–Roşu (square-free rozřezání 143, 330, 4830).
+4. **#159:** erdosproblems.com uvádí slabší dolní mez (Spencer 1977) než DS1 (Bohman–Keevash 2010).
+5. **Stav v `data/problems.yaml` zaostává:** #101 tam má `open / unformalized`, přestože existují Lean důkazy z prosince 2026.
 
 Nic z toho jsem nikam nehlásil ani nepublikoval (pravidlo 1).
 
@@ -36,27 +52,31 @@ Nic z toho jsem nikam nehlásil ani nepublikoval (pravidlo 1).
 
 | Tvrzení | Jak ověřeno |
 |---|---|
-| 5 známých UPN splňuje definici | `scripts/1052/upn_verify.py`: přímo z definice (všichni dělitelé, $\gcd(d,n/d)=1$) |
+| 5 známých UPN splňuje definici | `scripts/1052/upn_verify.py`: přímo z definice |
 | žádné jiné UPN $\le10^6$ | tamtéž, sken z definice |
 | žádné jiné UPN s komponentami $\le10^7$ | dvě nezávislé metody (DFS, CP-SAT) |
-| žádné jiné UPN s komponentami $\le10^{10}$ | DFS (podmíněno lemmatem) |
-| numerické konfigurace #99 | `scripts/99/check_config.py` (čistý Python, nezávislý na optimalizátoru) |
+| žádné jiné UPN s komponentami $\le10^{10}$ | DFS ve dvou implementacích (Python, C) se shodnými stromy; podmíněno lemmatem |
+| žádné jiné UPN s komponentami $\le10^{11}$ | DFS v C; podmíněno lemmatem a implementací |
+| jádro lemmatu o dosažitelnosti (#1052) | Lean 4.35.0-rc2 + Mathlib, `#print axioms`: jen standardní |
+| $\alpha(ER_q)$ pro $q\le13$ (#159) | CP-SAT; `scripts/159/check_polarity.py` (bez C4, nezávislost, hrubá síla pro $N\le60$) |
+| numerické konfigurace #99 | `scripts/99/check_config.py` (čistý Python) |
 | tabulka 4 Beeson–Roşu | `scripts/634/check_tables.py` (celá čísla, Heron) |
-| formální zadání #588 = slovní zadání | ruční rozbor Lean definic (results/588.md §3), AI, ne člověk |
 | `Challenge.lean` #588 = Formal Conjectures | `scripts/588/compare_statement.py` (doslovná shoda 5 deklarací) |
-| Lean důkaz #588 dokazuje `Challenge` | `lake build` (0 chyb), `#print axioms` (jen standardní), `lake comparator` v sandboxu proti čistému exportu zadání, jádra Lean + nanoda (results/588.md §5) |
+| Lean důkaz #588 dokazuje `Challenge` | `lake build`, `#print axioms`, `lake comparator` v sandboxu, jádra Lean + nanoda |
 | #101 (znění FC) plyne z #588 | `scripts/101/Erdos101FromFC.lean`, standardní axiomy |
 
 ## Co čeká na člověka (podrobně v [BLOCKED.md](BLOCKED.md))
 
-1. Lean důkaz #588/#101 je přestavěný a zkontrolovaný (2026-12-28). Člověk by měl ještě přečíst formální zadání a potvrdit, že odpovídá otázce. Build #634 (`mjbeeson/TriangleTilingPrimeLean` v1.0) běží.
-2. Zkontrolovat lemma o dosažitelnosti v results/1052.md (na něm stojí výsledek pro $B>10^7$).
-3. Google Scholar nebyl dostupný (403). Rešerše šla přes arXiv, Crossref, erdosproblems.com, registr Palomar a webové vyhledávání.
-4. `.github/workflows/lean.yml` je připravený jen na ruční spuštění a nespouštěl jsem ho. Repo zatím nemá `lakefile` ani `lean-toolchain`.
+1. Přečíst formální zadání #588/#101 a potvrdit, že odpovídá otázce. Kontrola v repu je strojová a AI, ne lidská.
+2. Spojovací krok lemmatu u #1052 (že množina nedosažených složek splňuje předpoklad Lean věty) je textový.
+3. Google Scholar nebyl dostupný (403).
+4. `.github/workflows/lean.yml` je připravený jen na ruční spuštění a nespouštěl jsem ho.
 
 ## Struktura výstupů
 
 - `results/<číslo>.md`: co jsem zkoušel, co vyšlo, odkazy
 - `results/data/<číslo>/`: logy a data výpočtů
-- `scripts/<číslo>/`: kód (Python 3; #1052 CP-SAT a #99 potřebují `ortools`, resp. `numpy`/`scipy`)
-- `STATUS.md`: přehledová tabulka
+- `scripts/<číslo>/`: kód (Python 3, C; CP-SAT potřebuje `ortools`)
+- `scripts/registry/`: index registru Palomar a výběr do NEXT.md
+- `STATUS.md`: přehledová tabulka a „kde nikdo nic nemá"
+- `NEXT.md`: dalších 6 problémů
