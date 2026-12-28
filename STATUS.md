@@ -8,5 +8,5 @@ Stavy: `nezačato`, `zkoušeno` (bez výsledku), `výsledek` (zdroj řešení / 
 | [#1052](https://www.erdosproblems.com/1052) | zkoušeno | otevřený; dílčí výpočet: šesté UPN má složku > 10^9 (dvě metody do 10^7) | [results/1052.md](results/1052.md) |
 | [#634](https://www.erdosproblems.com/634) | částečně (literatura) | prvočísla vyřešena (19 nejde): Beeson–Roşu arXiv:2607.23453 v4; složená n otevřená | [results/634.md](results/634.md) |
 | [#99](https://www.erdosproblems.com/99) | nezačato | | |
-| [#101](https://www.erdosproblems.com/101) | nezačato | | |
+| [#101](https://www.erdosproblems.com/101) | výsledek | zdroj řešení: případ k=4 Lean důkazu #588 + Lean důkaz Epoch; mnou nepřestavěn | [results/101.md](results/101.md) |
 | [#159](https://www.erdosproblems.com/159) | nezačato | | |
