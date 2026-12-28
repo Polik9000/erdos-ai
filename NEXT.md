@@ -2,6 +2,11 @@
 
 Seznam ze 28. 12. 2026. Kritéria podle zadání: otevřené, formalizované, s nízkou diskusí a ověřené v registru, že tam nic není.
 
+**Stav 28. 12. 2026 večer: všech 6 zpracováno v kole 3** (výsledky v [STATUS.md](STATUS.md) a [REPORT.md](REPORT.md)).
+- Dodatečná rešerše otevřených FC PR a aiXiv ukázala, že kritérium „v registru nic není" nestačilo.
+- U #1055 a #1073 existovala cizí rozpracování: v otevřených FC PR a na aiXiv. U #1203 a #463 jsou textové preprinty na aiXiv.
+- Zcela bez cizí práce zůstaly jen #693 a #680.
+
 ## Jak jsem vybíral
 
 1. **Strojový filtr**: [scripts/registry/select_next.py](scripts/registry/select_next.py) nad `data/problems.yaml` (stav ke dni stažení dat). Problém projde, jen když platí všechno z tohoto:
