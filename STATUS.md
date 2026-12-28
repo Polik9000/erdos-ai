@@ -10,3 +10,17 @@ Stavy: `zkoušeno` (bez výsledku), `částečně` (vyřešena jen část zadán
 | [#99](https://www.erdosproblems.com/99) | zkoušeno | otevřený; Lean dílčí výsledek (konečně mnoho optim ⇒ ano); numerika n≤40 bez protipříkladu | [results/99.md](results/99.md) |
 | [#101](https://www.erdosproblems.com/101) | výsledek | zdroj řešení: případ k=4 Lean důkazu #588 (znění z FC mnou odvozeno v Lean) + Lean důkaz Epoch (nestavěn) | [results/101.md](results/101.md) |
 | [#159](https://www.erdosproblems.com/159) | zkoušeno | otevřený (DS1.18 04/2026: důkaz není znám); kód nepomůže | [results/159.md](results/159.md) |
+
+## Kde nikdo nic nemá (kontrola 2026-12-28)
+
+Prošel jsem Formal Conjectures (HEAD `017f9f7`), celý registr Palomar (4677 záznamů do 25. 12. 2026), arXiv a stránky problémů a fóra.
+
+| Problém | Cizí řešení nebo rozpracování |
+|---|---|
+| #159 | **nikdo nic nemá**: FC `research open`, Palomar nic, arXiv nic nového, 0 komentářů, 0 proof claims |
+| #1052 | celý problém nikdo. Jen Lean varianty $v_2\le2$ a $v_2\le6$ (Palomar), arXiv:2605.20475 (redukce) |
+| #99 | celý problém nikdo. Dílčí Lean výsledek (Palomar 2026-10-16-000010, Stewart): konečně mnoho optim ⇒ ano |
+| #634 | prvočísla: Beeson–Roşu + Lean. Složená n: dva neověřené repozitáře (ElVec1o, maddog107), viz results/634.md |
+| #588, #101 | vyřešeno (Lean, Palomar) |
+
+Další problémy, u kterých nikdo nic nemá: [NEXT.md](NEXT.md).
