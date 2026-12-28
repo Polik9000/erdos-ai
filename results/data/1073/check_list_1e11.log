@@ -1,0 +1,9 @@
+rows 11602 bad 0
+other 126
+p^2 7
+pq, n = p-1 (Wilson pair) 4796
+pq, other n 6673
+
+real	3m19.110s
+user	3m18.676s
+sys	0m0.000s
