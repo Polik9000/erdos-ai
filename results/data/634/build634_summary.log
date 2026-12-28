@@ -1,0 +1,42 @@
+== build634_serial1.log: 39 built, 0 OOM kills
+== build634_parallel.log: 344 built, 5 OOM kills
+== build634_serial2.log: 4 built, 0 OOM kills
+== build634_parallel2.log: 690 built, 5 OOM kills
+== build634.log: 103 built, 0 OOM kills
+
+== final log (serial OOM-killed modules, then parallel round):
+[serial 15:49:20] Erdos634.Draft.LaczFormalR2L_180
+Build completed successfully (3 jobs).
+[serial 16:04:00] Erdos634.Draft.LaczFormalWireData5
+Build completed successfully (8803 jobs).
+[serial 16:06:06] Erdos634.Draft.LaczFormalR2L_200
+Build completed successfully (3 jobs).
+[serial 16:41:48] Erdos634.Draft.G3CIso2673
+Build completed successfully (3188 jobs).
+[serial 16:44:59] parallel rounds
+[lakeguard 16:44:59] round 1: parallel lake build (0s elapsed)
+Build completed successfully (9656 jobs).
+[lakeguard 16:53:58] round 1: parallel rc=0 killed=False lowest MemAvailable 10.5 GB
+[lakeguard 16:53:58] done after 538s
+exit=0 wall=3878s
+
+== OOM-killed modules (exit 137), later built alone:
+✖ [8808/8866] Building Erdos634.Draft.LaczFormalR2CertE (366s)
+--
+✖ [8833/8888] Building Erdos634.Draft.LaczFormalR2L_125 (894s)
+--
+✖ [8845/8909] Building Erdos634.Draft.LaczFormalRegFan (64s)
+--
+✖ [8880/8929] Building Erdos634.Draft.LaczFormalR2L_192 (722s)
+--
+✖ [8883/8929] Building Erdos634.Draft.LaczFormalR2L_160 (968s)
+--
+✖ [8773/8936] Building Erdos634.Draft.LaczFormalR2CertE (88s)
+--
+✖ [8818/8940] Building Erdos634.Draft.LaczFormalR2L_180 (987s)
+--
+✖ [8943/8994] Building Erdos634.Draft.LaczFormalWireData5 (168s)
+--
+✖ [9075/9110] Building Erdos634.Draft.LaczFormalR2L_200 (2481s)
+--
+✖ [9080/9110] Building Erdos634.Draft.G3CIso2673 (314s)

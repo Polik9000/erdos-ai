@@ -1,0 +1,35 @@
+@TriangleTiling.Prime.prime634cor : ∀ {N : ℕ},
+  Nat.Prime N → (Nonempty (Erdos634.Geometry.CongruentDissection N) ↔ N = 2 ∨ N = 3 ∨ N % 4 = 1)
+structure Erdos634.Geometry.CongruentDissection (N : ℕ) : Type
+number of parameters: 1
+parents:
+  Erdos634.Geometry.CongruentDissection.toDissection : Erdos634.Geometry.Dissection N
+fields:
+  Erdos634.Geometry.Dissection.target : Erdos634.Geometry.Tri
+  Erdos634.Geometry.Dissection.tile : Fin N → Erdos634.Geometry.Tri
+  Erdos634.Geometry.Dissection.covers : ⋃ i, (self.tile i).carrier = self.target.carrier
+  Erdos634.Geometry.Dissection.interiors_disjoint : Pairwise fun i j =>
+      Disjoint (interior (self.tile i).carrier) (interior (self.tile j).carrier)
+  Erdos634.Geometry.CongruentDissection.model : Erdos634.Geometry.Tri
+  Erdos634.Geometry.CongruentDissection.tiles_congruent : ∀ (i : Fin N), (self.tile i).Congruent self.model
+constructor:
+  Erdos634.Geometry.CongruentDissection.mk {N : ℕ} (toDissection : Erdos634.Geometry.Dissection N)
+    (model : Erdos634.Geometry.Tri) (tiles_congruent : ∀ (i : Fin N), (toDissection.tile i).Congruent model) :
+    Erdos634.Geometry.CongruentDissection N
+field notation resolution order:
+  Erdos634.Geometry.CongruentDissection, Erdos634.Geometry.Dissection
+structure Erdos634.Geometry.Dissection (N : ℕ) : Type
+number of parameters: 1
+fields:
+  Erdos634.Geometry.Dissection.target : Erdos634.Geometry.Tri
+  Erdos634.Geometry.Dissection.tile : Fin N → Erdos634.Geometry.Tri
+  Erdos634.Geometry.Dissection.covers : ⋃ i, (self.tile i).carrier = self.target.carrier
+  Erdos634.Geometry.Dissection.interiors_disjoint : Pairwise fun i j =>
+      Disjoint (interior (self.tile i).carrier) (interior (self.tile j).carrier)
+constructor:
+  Erdos634.Geometry.Dissection.mk {N : ℕ} (target : Erdos634.Geometry.Tri) (tile : Fin N → Erdos634.Geometry.Tri)
+    (covers : ⋃ i, (tile i).carrier = target.carrier)
+    (interiors_disjoint : Pairwise fun i j => Disjoint (interior (tile i).carrier) (interior (tile j).carrier)) :
+    Erdos634.Geometry.Dissection N
+'TriangleTiling.Prime.prime634cor' depends on axioms: [propext, Classical.choice, Quot.sound]
+rc=0 wall=5s
