@@ -1,0 +1,8 @@
+sign 1: C and Python agree up to 10^8
+real	0m52.945s
+user	0m52.145s
+sys	0m0.672s
+sign -1: C and Python agree up to 10^8
+real	0m53.408s
+user	0m52.579s
+sys	0m0.698s

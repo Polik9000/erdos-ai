@@ -1,0 +1,2 @@
+Erdos1055.exists_p : ∀ (r : ℕ+), ∃ p, Nat.Prime p ∧ Erdos1055.IsOfClass r p
+'Erdos1055.exists_p' depends on axioms: [propext, Classical.choice, Quot.sound]
