@@ -1,0 +1,5 @@
+n=  4 min=0.999999999962 diam/min=1.414213562 unit_tri(1e-6)=  0 unit_tri(1e-4)=  0 closest=4.14e-01
+n=  5 min=0.999999999958 diam/min=1.618033989 unit_tri(1e-6)=  0 unit_tri(1e-4)=  0 closest=6.18e-01
+n=  6 min=0.999999999931 diam/min=1.902113033 unit_tri(1e-6)=  0 unit_tri(1e-4)=  0 closest=1.76e-01
+n=  7 min=0.999999999971 diam/min=2.000000000 unit_tri(1e-6)=  6 unit_tri(1e-4)=  6 closest=4.96e-11
+n=  8 min=0.999999999931 diam/min=2.246979604 unit_tri(1e-6)=  0 unit_tri(1e-4)=  0 closest=8.76e-03
