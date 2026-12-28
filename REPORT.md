@@ -1,7 +1,7 @@
 # Report z bezobslužného běhu (2026-12-28)
 
 > Nic z tohoto repa není ověřený důkaz, dokud to nepotvrdí Lean nebo člověk.
-> Kde píšu „Lean důkaz", jde o důkaz třetí strany zkontrolovaný jejich nástroji (registr Palomar). Sám jsem ho nepřestavěl.
+> Kde píšu „Lean důkaz", jde o důkaz třetí strany. Důkaz #588 (a z něj #101) jsem 2026-12-28 sám přestavěl a zkontroloval nástrojem `lake comparator`. Ostatní jsem nestavěl.
 
 ## Metrika
 
@@ -11,8 +11,8 @@ Ověřený protipříklad: 0. Vlastní důkaz s kontrolovanými kroky: 0.
 
 | Problém | Stav | Výsledek | Typ výsledku |
 |---|---|---|---|
-| [#588](results/588.md) | výsledek | kladně pro každé $k\ge4$: Lean důkaz (PALOMAR-2026-12-18-000143) | zdroj řešení (Lean, třetí strana) |
-| [#101](results/101.md) | výsledek | případ $k=4$ důkazu #588; také Lean důkaz Epoch Research | zdroj řešení (Lean, třetí strana) |
+| [#588](results/588.md) | výsledek | kladně pro každé $k\ge4$: Lean důkaz (PALOMAR-2026-12-18-000143), mnou přestavěn, Comparator OK | zdroj řešení (Lean, třetí strana, ověřeno) |
+| [#101](results/101.md) | výsledek | případ $k=4$ důkazu #588, znění z Formal Conjectures odvozeno v Lean; také Lean důkaz Epoch Research | zdroj řešení (Lean, třetí strana, ověřeno) |
 | [#634](results/634.md) | částečně | prvočísla vyřešena: $p$ jde ⇔ $p=2,3$ nebo $p\equiv1\pmod 4$; **19 nejde** (Beeson–Roşu, arXiv:2607.23453 v4, Lean podle autorů). Složená $n$ otevřená | zdroj řešení podotázky |
 | [#1052](results/1052.md) | zkoušeno | otevřené. Vlastní výpočet: šesté UPN má prvomocninnou složku $>10^{10}$ | dílčí výpočet |
 | [#99](results/99.md) | zkoušeno | otevřené. Lean dílčí výsledek (Stewart): konečně mnoho optim ⇒ ano. Numerika $n\le40$: od $n\ge10$ vždy jednotkový trojúhelník | dílčí literatura + numerika |
@@ -42,11 +42,14 @@ Nic z toho jsem nikam nehlásil ani nepublikoval (pravidlo 1).
 | žádné jiné UPN s komponentami $\le10^{10}$ | DFS (podmíněno lemmatem) |
 | numerické konfigurace #99 | `scripts/99/check_config.py` (čistý Python, nezávislý na optimalizátoru) |
 | tabulka 4 Beeson–Roşu | `scripts/634/check_tables.py` (celá čísla, Heron) |
-| formální zadání #588 = slovní zadání | ruční rozbor Lean definic (results/588.md §3) |
+| formální zadání #588 = slovní zadání | ruční rozbor Lean definic (results/588.md §3), AI, ne člověk |
+| `Challenge.lean` #588 = Formal Conjectures | `scripts/588/compare_statement.py` (doslovná shoda 5 deklarací) |
+| Lean důkaz #588 dokazuje `Challenge` | `lake build` (0 chyb), `#print axioms` (jen standardní), `lake comparator` v sandboxu proti čistému exportu zadání, jádra Lean + nanoda (results/588.md §5) |
+| #101 (znění FC) plyne z #588 | `scripts/101/Erdos101FromFC.lean`, standardní axiomy |
 
 ## Co čeká na člověka (podrobně v [BLOCKED.md](BLOCKED.md))
 
-1. Spustit `lake build` pro Lean důkazy #588/#101 (repo `tokengr1nder/Erdos588` @ `aebd8ab…`) a #634 (`mjbeeson/TriangleTilingPrimeLean` v1.0). Tato session nesměla číst cizí GitHub repozitáře.
+1. Lean důkaz #588/#101 je přestavěný a zkontrolovaný (2026-12-28). Člověk by měl ještě přečíst formální zadání a potvrdit, že odpovídá otázce. Build #634 (`mjbeeson/TriangleTilingPrimeLean` v1.0) běží.
 2. Zkontrolovat lemma o dosažitelnosti v results/1052.md (na něm stojí výsledek pro $B>10^7$).
 3. Google Scholar nebyl dostupný (403). Rešerše šla přes arXiv, Crossref, erdosproblems.com, registr Palomar a webové vyhledávání.
 4. `.github/workflows/lean.yml` je připravený jen na ruční spuštění a nespouštěl jsem ho. Repo zatím nemá `lakefile` ani `lean-toolchain`.

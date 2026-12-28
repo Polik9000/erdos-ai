@@ -1,0 +1,3 @@
+Erdos588.erdos_588 : ∀ (k : ℕ),
+  4 ≤ k → (fun n => ↑(Erdos588.numLinesWithPointsMax k n)) =o[Filter.atTop] fun n => ↑n ^ 2
+'Erdos588.erdos_588' depends on axioms: [propext, Classical.choice, Quot.sound]

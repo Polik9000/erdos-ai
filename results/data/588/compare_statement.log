@@ -1,0 +1,8 @@
+SAME  notation ℝ²  (challenge hits=1, fc hits=1)
+SAME  NonCollinearFor  (challenge hits=1, fc hits=1)
+SAME  linesWithPointsFor  (challenge hits=1, fc hits=1)
+SAME  numLinesWithPointsMax  (challenge hits=1, fc hits=1)
+SAME  erdos_588  (challenge hits=1, fc hits=1)
+  challenge variable {V P : Type*} {n : ℕ}
+  challenge variable [NormedAddCommGroup V] [InnerProductSpace ℝ V] [MetricSpace P] [NormedAddTorsor V P]
+ALL SAME

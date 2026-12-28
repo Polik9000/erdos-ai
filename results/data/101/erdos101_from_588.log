@@ -1,0 +1,1 @@
+'Erdos101Check.erdos_101' depends on axioms: [propext, Classical.choice, Quot.sound]

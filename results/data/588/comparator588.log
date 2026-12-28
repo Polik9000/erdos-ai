@@ -1,0 +1,10 @@
+Resolving dependencies
+Building Submission.E101.Official
+Build completed successfully (4743 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Erdos588.erdos_588, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Submission.E101.Official
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+exit=0 wall=1123s
