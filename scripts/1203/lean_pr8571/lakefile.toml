@@ -1,0 +1,16 @@
+name = "es1203b"
+defaultTargets = ["Challenge", "Lemmas1203", "Solution"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "065356127b1dc0016f66b7283ce0ce2c4055aa55"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Lemmas1203"
+
+[[lean_lib]]
+name = "Solution"

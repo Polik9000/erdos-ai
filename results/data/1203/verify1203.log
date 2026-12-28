@@ -1,0 +1,30 @@
+⚠ [8933/8934] Replayed Challenge
+warning: Challenge.lean:22:8: declaration uses `sorry`
+Build completed successfully (8934 jobs).
+'Erdos1203.erdos_1203.variants.lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Resolving dependencies
+Building Solution
+Build completed successfully (8932 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Erdos1203.erdos_1203.variants.lower_bound, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+⚠ [8931/8936] Replayed Challenge
+warning: Challenge.lean:21:8: declaration uses `sorry`
+Build completed successfully (8936 jobs).
+'Erdos1203.erdos_1203.variants.lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Resolving dependencies
+Building Solution
+Build completed successfully (8933 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Erdos1203.erdos_1203.variants.lower_bound, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+
+real	3m8.406s
+user	0m52.477s
+sys	0m12.773s
