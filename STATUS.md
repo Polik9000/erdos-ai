@@ -1,6 +1,6 @@
 # Stav
 
-Stavy: `nezačato`, `zkoušeno` (bez výsledku), `výsledek` (zdroj řešení / ověřený protipříklad / kontrolovaný důkaz).
+Stavy: `zkoušeno` (bez výsledku), `částečně` (vyřešena jen část zadání), `výsledek` (zdroj řešení / ověřený protipříklad / kontrolovaný důkaz).
 
 | Problém | Stav | Výsledek | Odkaz |
 |---|---|---|---|
