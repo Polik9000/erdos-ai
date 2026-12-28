@@ -11,6 +11,7 @@ Stavy: `zkoušeno` (bez výsledku), `částečně` (vyřešena jen část zadán
 | [#101](https://www.erdosproblems.com/101) | výsledek | zdroj řešení: případ k=4 Lean důkazu #588 (znění z FC mnou odvozeno v Lean) + Lean důkaz Epoch (nestavěn) | [results/101.md](results/101.md) |
 | [#159](https://www.erdosproblems.com/159) | zkoušeno (4 pokusy) | otevřený (DS1.18 04/2026: důkaz není znám); **nikdo nic nemá** (kontrola 2026-12-28); polaritní grafy q≤13: α≈0.8·N^{3/4}, protipříklad nejsou | [results/159.md](results/159.md) |
 | [#1055](https://www.erdosproblems.com/1055) | zkoušeno (3 pokusy) | otevřený; **nikdo nic nemá**; dílčí: Lean důkaz FC varianty `exists_p` (každá třída je neprázdná; Comparator OK, jádra Lean + nanoda); třídy všech prvočísel do 4·10^9 pro p±1, shoda s A005113 a(1..14) a A056637 a(1..15) | [results/1055.md](results/1055.md) |
+| [#693](https://www.erdosproblems.com/693) | zkoušeno (2 pokusy) | otevřený; **nikdo nic nemá**; max. mezery pro k=2 (n≤3000 všechna, vybraná do 1.28·10^5), k=3..5; vždy ≤1.73(log n)^2, bez protipříkladu; shoda s A391118 (n≤1000) a s hrubou silou | [results/693.md](results/693.md) |
 
 ## Kde nikdo nic nemá (kontrola 2026-12-28)
 
@@ -20,6 +21,7 @@ Prošel jsem Formal Conjectures (HEAD `017f9f7`), celý registr Palomar (4677 z�
 |---|---|
 | #159 | **nikdo nic nemá**: FC `research open`, Palomar nic, arXiv nic nového, 0 komentářů, 0 proof claims |
 | #1055 | **nikdo nic nemá**: FC `research open` (varianta `exists_p` `textbook` bez důkazu, teď dokázána zde), Palomar nic, arXiv nic, 0 komentářů, 0 proof claims |
+| #693 | **nikdo nic nemá**: FC `research open`, Palomar nic, arXiv jen práce o hustotě (Ford 2008, Ford–Gabdullin–Pratt 2026, Haddad), 0 komentářů, 0 proof claims |
 | #1052 | celý problém nikdo. Jen Lean varianty $v_2\le2$ a $v_2\le6$ (Palomar), arXiv:2605.20475 (redukce) |
 | #99 | celý problém nikdo. Dílčí Lean výsledek (Palomar 2026-10-16-000010, Stewart): konečně mnoho optim ⇒ ano, ověřen comparatorem |
 | #634 | prvočísla: Beeson–Roşu + Lean. Složená n: dva neověřené repozitáře (ElVec1o, maddog107), viz results/634.md |

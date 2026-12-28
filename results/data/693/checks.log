@@ -1,0 +1,6 @@
+# C (gaps693.c) vs Python brute force (check_gaps.py) and vs OEIS A391118 b-file (W. A. Carney, n=3..1000)
+k=2 n=2..150: identical
+k=3 n=2..30: identical
+k=4 n=2..12: identical
+k=5 n=2..7: identical
+k=2 n=3..1000: identical to b391118.txt (998 lines)
