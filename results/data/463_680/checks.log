@@ -1,0 +1,17 @@
+# 2026-12-28 checks for scripts/463_680/lpfstats.c
+lpfstats vs check_small.py: compared n = 2..100000 (99999 values), mismatches 0
+s(n) vs A401176 b-file: n = 2..10000 (9999 terms), mismatches 0
+# spot checks at extreme values of the 10^10 run (scripts/463_680/spot_check.py, trial division):
+2010739 G=1144 s=1249 K=30 c*=1.2791 G/sqrt(n)=0.8068 s/sqrt(n)=0.8808
+191912813 G=11718 s=13657 K=54 c*=1.2963 G/sqrt(n)=0.8459 s/sqrt(n)=0.9858
+630045139 G=23028 s=24607 K=52 c*=1.2958 G/sqrt(n)=0.9174 s/sqrt(n)=0.9803
+7293891653 G=80558 s=77711 K=234 c*=1.4846 G/sqrt(n)=0.9433 s/sqrt(n)=0.9099
+9806911999 G=89784 s=95889 K=208 c*=1.5952 G/sqrt(n)=0.9066 s/sqrt(n)=0.9683
+267380 G=3 s=44 K=1 c*=4.1655 G/sqrt(n)=0.0058 s/sqrt(n)=0.0851
+8798602272 G=74387 s=86434 K=1 c*=8.9704 G/sqrt(n)=0.7930 s/sqrt(n)=0.9215
+4422347064 G=51689 s=62128 K=1 c*=4.4420 G/sqrt(n)=0.7773 s/sqrt(n)=0.9342
+9998200080 G=93053 s=99990 K=1 c*=11.5128 G/sqrt(n)=0.9306 s/sqrt(n)=1.0000
+9301453183 G=90898 s=91407 K=40 c*=1.3717 G/sqrt(n)=0.9425 s/sqrt(n)=0.9478
+19378 G=0 s=0 K=1 c*=9.8719 G/sqrt(n)=0.0000 s/sqrt(n)=0.0000
+19380 G=0 s=0 K=1 c*=9.8720 G/sqrt(n)=0.0000 s/sqrt(n)=0.0000
+19381 G=18 s=1 K=6 c*=4.0304 G/sqrt(n)=0.1293 s/sqrt(n)=0.0072
