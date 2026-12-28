@@ -1,0 +1,17 @@
+Erdos99.erdos99_finite_multiplicity : ∀ᶠ (n : ℕ) in Filter.atTop,
+  Erdos99.numOptimalClasses n < ⊤ → ∀ (X : Finset Erdos99.Plane), Erdos99.IsOptimal n X → Erdos99.HasUnitTriangle X
+Erdos99.erdos99_finite_multiplicity_explicit : ∃ N,
+  ∀ n ≥ N,
+    Erdos99.numOptimalClasses n < ⊤ →
+      ∀ (X : Finset (EuclideanSpace ℝ (Fin 2))),
+        X.card = n →
+          (∀ x ∈ X, ∀ y ∈ X, x ≠ y → 1 ≤ dist x y) →
+            (∀ (Y : Finset (EuclideanSpace ℝ (Fin 2))),
+                Y.card = n → (∀ x ∈ Y, ∀ y ∈ Y, x ≠ y → 1 ≤ dist x y) → Metric.diam ↑X ≤ Metric.diam ↑Y) →
+              ∃ a ∈ X, ∃ b ∈ X, ∃ c ∈ X, dist a b = 1 ∧ dist b c = 1 ∧ dist a c = 1
+Erdos99.erdos99_of_finite_multiplicity : (∀ᶠ (n : ℕ) in Filter.atTop, Erdos99.numOptimalClasses n < ⊤) →
+  Erdos99.Erdos99Conjecture
+'Erdos99.erdos99_finite_multiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos99.erdos99_finite_multiplicity_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos99.erdos99_of_finite_multiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+rc=0 wall=332s
