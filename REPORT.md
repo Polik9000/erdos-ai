@@ -14,7 +14,7 @@ Ověřený protipříklad: 0. Vlastní důkaz s kontrolovanými kroky: 0.
 | [#588](results/588.md) | výsledek | kladně pro každé $k\ge4$: Lean důkaz (PALOMAR-2026-12-18-000143) | zdroj řešení (Lean, třetí strana) |
 | [#101](results/101.md) | výsledek | případ $k=4$ důkazu #588; také Lean důkaz Epoch Research | zdroj řešení (Lean, třetí strana) |
 | [#634](results/634.md) | částečně | prvočísla vyřešena: $p$ jde ⇔ $p=2,3$ nebo $p\equiv1\pmod 4$; **19 nejde** (Beeson–Roşu, arXiv:2607.23453 v4, Lean podle autorů). Složená $n$ otevřená | zdroj řešení podotázky |
-| [#1052](results/1052.md) | zkoušeno | otevřené. Vlastní výpočet: šesté UPN má prvomocninnou složku $>10^9$ | dílčí výpočet |
+| [#1052](results/1052.md) | zkoušeno | otevřené. Vlastní výpočet: šesté UPN má prvomocninnou složku $>10^{10}$ | dílčí výpočet |
 | [#99](results/99.md) | zkoušeno | otevřené. Lean dílčí výsledek (Stewart): konečně mnoho optim ⇒ ano. Numerika $n\le40$: od $n\ge10$ vždy jednotkový trojúhelník | dílčí literatura + numerika |
 | [#159](results/159.md) | zkoušeno | otevřené (Radziszowski DS1.18, 04/2026: „no such proof is known") | — |
 
@@ -23,7 +23,7 @@ Všech šest problémů je zkoušeno. Na žádný jsem nepotřeboval všech 5 po
 ## Co je nové oproti tomu, co jsem našel
 
 1. **#1052:** úplné prohledávání „boxu složek" nezávislou metodou (DFS od semene $2^a+1$). Úplnost se opírá o krátké lemma o dosažitelnosti (textový důkaz v results/1052.md, **návrh, čeká na člověka**).
-   Do $B=10^7$ souhlasí s vlastní implementací CP-SAT modelu bez lemmatu a s publikovaným výpočtem na erdosproblemaday.com. Rozšířeno na $B=10^9$ (59 mil. uzlů, 133 s).
+   Do $B=10^7$ souhlasí s vlastní implementací CP-SAT modelu bez lemmatu a s publikovaným výpočtem na erdosproblemaday.com. Rozšířeno na $B=10^{10}$ (918 mil. uzlů, 43 min).
    Vedlejší nález: v arXiv:2605.20475 (Prop. 1) je chybný krok $p-1\mid p^e+1$. Přepočítáno, totéž hlásí erdosproblemaday.com.
 2. **#99:** numerické optimum pro $n\le40$ reprodukuje všechna mně známá přesná $D(n)$ ($n=4..13$) na 9 číslic včetně počtu jednotkových trojúhelníků (10, 12, 13). Bez jednotkového trojúhelníku vyšla jen $n=4,5,6,8,9$.
 3. **#634:** přesnou aritmetikou jsem zkontroloval tabulku 4 z Beeson–Roşu (square-free rozřezání 143, 330, 4830): úhly i poměr ploch sedí.
@@ -39,7 +39,7 @@ Nic z toho jsem nikam nehlásil ani nepublikoval (pravidlo 1).
 | 5 známých UPN splňuje definici | `scripts/1052/upn_verify.py`: přímo z definice (všichni dělitelé, $\gcd(d,n/d)=1$) |
 | žádné jiné UPN $\le10^6$ | tamtéž, sken z definice |
 | žádné jiné UPN s komponentami $\le10^7$ | dvě nezávislé metody (DFS, CP-SAT) |
-| žádné jiné UPN s komponentami $\le10^9$ | DFS (podmíněno lemmatem) |
+| žádné jiné UPN s komponentami $\le10^{10}$ | DFS (podmíněno lemmatem) |
 | numerické konfigurace #99 | `scripts/99/check_config.py` (čistý Python, nezávislý na optimalizátoru) |
 | tabulka 4 Beeson–Roşu | `scripts/634/check_tables.py` (celá čísla, Heron) |
 | formální zadání #588 = slovní zadání | ruční rozbor Lean definic (results/588.md §3) |
