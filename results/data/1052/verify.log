@@ -1,0 +1,6 @@
+6: unitary divisors=4, sum of proper ones=6, unitary perfect=True
+60: unitary divisors=8, sum of proper ones=60, unitary perfect=True
+90: unitary divisors=8, sum of proper ones=90, unitary perfect=True
+87360: unitary divisors=32, sum of proper ones=87360, unitary perfect=True
+146361946186458562560000: unitary divisors=4096, sum of proper ones=146361946186458562560000, unitary perfect=True
+scan m <= 1000000: unitary perfect = [6, 60, 90, 87360]

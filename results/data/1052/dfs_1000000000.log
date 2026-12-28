@@ -1,0 +1,6 @@
+B=1000000000  a=1..29  nodes=59058284  time=132.7s
+6 a= 1 odd components: [3]
+60 a= 2 odd components: [3, 5]
+90 a= 1 odd components: [9, 5]
+87360 a= 6 odd components: [3, 5, 7, 13]
+146361946186458562560000 a= 18 odd components: [3, 625, 7, 11, 13, 19, 37, 79, 109, 157, 313]
