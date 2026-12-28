@@ -1,0 +1,35 @@
+== B=100000000
+solution 6 sigma*(n)=2n: True
+solution 90 sigma*(n)=2n: True
+solution 60 sigma*(n)=2n: True
+solution 87360 sigma*(n)=2n: True
+solution 146361946186458562560000 sigma*(n)=2n: True
+C total nodes 12889714
+Python total nodes 12889714 | per-a nodes identical: True | solutions identical: True
+OK
+== B=1000000000
+solution 6 sigma*(n)=2n: True
+solution 90 sigma*(n)=2n: True
+solution 60 sigma*(n)=2n: True
+solution 87360 sigma*(n)=2n: True
+solution 146361946186458562560000 sigma*(n)=2n: True
+C total nodes 59058284
+Python total nodes 59058284 | per-a nodes identical: True | solutions identical: True
+OK
+== B=10000000000
+solution 6 sigma*(n)=2n: True
+solution 90 sigma*(n)=2n: True
+solution 60 sigma*(n)=2n: True
+solution 87360 sigma*(n)=2n: True
+solution 146361946186458562560000 sigma*(n)=2n: True
+C total nodes 918480418
+Python total nodes 918480418 | per-a nodes identical: True | solutions identical: True
+OK
+== B=100000000000 (C only)
+solution 6 sigma*(n)=2n: True
+solution 90 sigma*(n)=2n: True
+solution 60 sigma*(n)=2n: True
+solution 87360 sigma*(n)=2n: True
+solution 146361946186458562560000 sigma*(n)=2n: True
+C total nodes 9996745658
+OK
