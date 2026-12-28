@@ -1,0 +1,45 @@
+/home/user/lean/fresh/foreign_src/pr11225_1055.lean: OK
+/home/user/lean/fresh/foreign_src/earakely_Erdos1055.lean: OK
+⚠ [8931/8934] Built Challenge (4.2s)
+warning: Challenge.lean:31:8: declaration uses `sorry`
+✔ [8933/8934] Built Solution (5.2s)
+Build completed successfully (8934 jobs).
+'Erdos1055.exists_p' depends on axioms: [propext, Classical.choice, Quot.sound]
+Resolving dependencies
+Building Solution
+Build completed successfully (8932 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Erdos1055.exists_p, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+⚠ [8931/8938] Built Challenge (4.1s)
+warning: Challenge.lean:31:8: declaration uses `sorry`
+✔ [8933/8938] Built Defs1055 (4.1s)
+⚠ [8935/8938] Built Erdos1055EA (4.5s)
+warning: Erdos1055EA.lean:101:24: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+✔ [8937/8938] Built Solution (3.7s)
+Build completed successfully (8938 jobs).
+'Erdos1055.exists_p' depends on axioms: [propext, Classical.choice, Quot.sound]
+Resolving dependencies
+Building Solution
+⚠ [8932/8934] Replayed Erdos1055EA
+warning: Erdos1055EA.lean:101:24: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Build completed successfully (8934 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Erdos1055.exists_p, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+
+real	8m3.167s
+user	1m34.486s
+sys	0m23.826s

@@ -10,9 +10,9 @@ Stavy: `zkoušeno` (bez výsledku), `částečně` (vyřešena jen část zadán
 | [#99](https://www.erdosproblems.com/99) | zkoušeno | otevřený; **ověřeno cizí dílčí řešení** (Lean, Stewart: konečně mnoho optim ⇒ ano; mnou postaveno, Comparator OK, jádra Lean + nanoda); numerika n≤40 bez protipříkladu | [results/99.md](results/99.md) |
 | [#101](https://www.erdosproblems.com/101) | výsledek | zdroj řešení: případ k=4 Lean důkazu #588 (znění z FC mnou odvozeno v Lean) + Lean důkaz Epoch (nestavěn) | [results/101.md](results/101.md) |
 | [#159](https://www.erdosproblems.com/159) | zkoušeno (4 pokusy) | otevřený (DS1.18 04/2026: důkaz není znám); **nikdo nic nemá** (kontrola 2026-12-28); polaritní grafy q≤13: α≈0.8·N^{3/4}, protipříklad nejsou | [results/159.md](results/159.md) |
-| [#1055](https://www.erdosproblems.com/1055) | zkoušeno (3 pokusy) | otevřený; **nikdo nic nemá**; dílčí: Lean důkaz FC varianty `exists_p` (každá třída je neprázdná; Comparator OK, jádra Lean + nanoda); třídy všech prvočísel do 4·10^9 pro p±1, shoda s A005113 a(1..14) a A056637 a(1..15) | [results/1055.md](results/1055.md) |
+| [#1055](https://www.erdosproblems.com/1055) | zkoušeno (3 pokusy) + **ověřeno cizí řešení** varianty | otevřený; k hlavním otázkám nikdo nic nemá; dílčí: Lean důkaz FC varianty `exists_p` (každá třída je neprázdná; Comparator OK). **Starší cizí důkazy téže varianty** (FC PR #11225, rolottr; earakely-scale/erdos přes FC PR #8909) jsem ověřil comparatorem. Třídy všech prvočísel do 4·10^9 pro p±1, shoda s A005113 a(1..14) a A056637 a(1..15) | [results/1055.md](results/1055.md) |
 | [#693](https://www.erdosproblems.com/693) | zkoušeno (2 pokusy) | otevřený; **nikdo nic nemá**; max. mezery pro k=2 (n≤3000 všechna, vybraná do 1.28·10^5), k=3..5; vždy ≤1.73(log n)^2, bez protipříkladu; shoda s A391118 (n≤1000) a s hrubou silou | [results/693.md](results/693.md) |
-| [#1073](https://www.erdosproblems.com/1073) | zkoušeno (2 pokusy) | otevřený; **nikdo nic nemá** (OEIS jen heuristika); všechna u<10^11: A(10^11)=11602, A(x)≈24·√x/log²x pro 10^5≤x≤10^11 (data ukazují na odpověď „ne“, bez důkazu); shoda s b-filem A256519, hrubou silou do 3·10^7 a přímou kontrolou každého u | [results/1073.md](results/1073.md) |
+| [#1073](https://www.erdosproblems.com/1073) | zkoušeno (2 pokusy) + **ověřeno cizí řešení** dílčího odhadu | otevřený. Rozpracování: Jain (aiXiv 2612.04324, data do 10^12, A(x) ≪ x/√(log x loglog x)), FC PR #10801 + Lean důkaz A(x) ≪ x/log x (nulltakt, Comparator OK). Vlastní data: všechna u<10^11, A(10^11)=11602, A(x)≈24·√x/log²x, shoda s b-filem A256519, Jainovým seznamem, hrubou silou a přímou kontrolou | [results/1073.md](results/1073.md) |
 | [#1203](https://www.erdosproblems.com/1203) | **dílčí: Lean důkaz varianty** | otevřený (F(n)→∞); **nikdo nic nemá**; dokázal jsem FC `erdos_1203.variants.lower_bound` (F(n) ≥ 1−ε, ve FC `sorry`), Comparator OK pro HEAD i pro znění z FC PR #8571 | [results/1203.md](results/1203.md) |
 
 ## Kde nikdo nic nemá (kontrola 2026-12-28)
@@ -22,9 +22,9 @@ Prošel jsem Formal Conjectures (HEAD `017f9f7`), celý registr Palomar (4677 z�
 | Problém | Cizí řešení nebo rozpracování |
 |---|---|
 | #159 | **nikdo nic nemá**: FC `research open`, Palomar nic, arXiv nic nového, 0 komentářů, 0 proof claims |
-| #1055 | **nikdo nic nemá**: FC `research open` (varianta `exists_p` `textbook` bez důkazu, teď dokázána zde), Palomar nic, arXiv nic, 0 komentářů, 0 proof claims |
+| #1055 | k hlavním otázkám **nikdo nic nemá**: FC `research open`, Palomar nic, arXiv nic, 0 komentářů. Varianta `exists_p` (`textbook`) má na HEAD `sorry`, ale v otevřených FC PR #11225 a #8909 jsou dva cizí důkazy (ověřeno, opraveno 28. 12. večer) |
 | #693 | **nikdo nic nemá**: FC `research open`, Palomar nic, arXiv jen práce o hustotě (Ford 2008, Ford–Gabdullin–Pratt 2026, Haddad), 0 komentářů, 0 proof claims |
-| #1073 | **nikdo nic nemá**: FC `research open`, Palomar nic, arXiv nic, 0 komentářů; OEIS A256519 má jen heuristickou domněnku (Singh, 12/2026) |
+| #1073 | ~~nikdo nic nemá~~ **opraveno 28. 12. večer:** FC HEAD, Palomar a arXiv nic, ale existuje preprint Jain (aiXiv 2612.04324) a FC PR #10801 s Lean důkazem A(x) ≪ x/log x (nulltakt). Hlavní otázka otevřená |
 | #1203 | **nikdo nic nemá**: FC hlavní `research open`, `lower_bound` `research solved` se `sorry`; PR #8571 jen mění znění; Palomar nic, arXiv nic |
 | #1052 | celý problém nikdo. Jen Lean varianty $v_2\le2$ a $v_2\le6$ (Palomar), arXiv:2605.20475 (redukce) |
 | #99 | celý problém nikdo. Dílčí Lean výsledek (Palomar 2026-10-16-000010, Stewart): konečně mnoho optim ⇒ ano, ověřen comparatorem |

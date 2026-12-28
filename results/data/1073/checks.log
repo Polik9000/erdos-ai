@@ -3,3 +3,4 @@ own list < 1e11: 11602
 first 10000 own terms equal the b-file: True
 brute force (scripts/1073/check_bruteforce.py) u < 3000000: 209 terms, equal to own list: True
 brute force (scripts/1073/check_bruteforce.py) u < 30000000: 431 terms, equal to own list: True
+Jain list (BhavJain07/open-problems-results @ f43c20a, results/erdos-1073/data/u_1e12.txt): 29985 terms <= 1e12, 11602 below 1e11; equal to own list below 1e11: True

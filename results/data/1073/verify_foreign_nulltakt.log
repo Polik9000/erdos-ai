@@ -1,0 +1,44 @@
+/home/user/lean/fresh/nt1073/FactorialDivisors.lean: OK
+⚠ [8931/8936] Built Challenge (4.8s)
+warning: Challenge.lean:20:8: declaration uses `sorry`
+ℹ [8933/8936] Built FactorialDivisors (5.7s)
+info: FactorialDivisors.lean:643:0: 'Erdos1073.count_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FactorialDivisors.lean:644:0: 'erdos1073_composite_factorial_plus_one_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FactorialDivisors.lean:645:0: 'erdos1073_composite_factorial_plus_one_le_x_over_log_x' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FactorialDivisors.lean:646:0: 'universal_rough_factorial_growth_composite_divisors_le_x_over_log_x' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: FactorialDivisors.lean:647:0: 'erdos1073_powerful_divisors_le_sqrt_x_over_log_x' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [8935/8936] Built Solution (3.9s)
+warning: Solution.lean:30:13: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+Build completed successfully (8936 jobs).
+'Erdos1073.erdos_1073.variants.upper_x_div_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+Resolving dependencies
+Building Solution
+ℹ [8930/8933] Replayed FactorialDivisors
+info: FactorialDivisors.lean:643:0: 'Erdos1073.count_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FactorialDivisors.lean:644:0: 'erdos1073_composite_factorial_plus_one_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FactorialDivisors.lean:645:0: 'erdos1073_composite_factorial_plus_one_le_x_over_log_x' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FactorialDivisors.lean:646:0: 'universal_rough_factorial_growth_composite_divisors_le_x_over_log_x' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: FactorialDivisors.lean:647:0: 'erdos1073_powerful_divisors_le_sqrt_x_over_log_x' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [8932/8933] Replayed Solution
+warning: Solution.lean:30:13: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+Build completed successfully (8933 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Erdos1073.erdos_1073.variants.upper_x_div_log, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+
+real	1m13.069s
+user	0m41.589s
+sys	0m10.273s

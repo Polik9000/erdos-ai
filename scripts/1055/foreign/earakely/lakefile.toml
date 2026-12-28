@@ -1,0 +1,19 @@
+name = "ea1055"
+defaultTargets = ["Challenge", "Defs1055", "Erdos1055EA", "Solution"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "065356127b1dc0016f66b7283ce0ce2c4055aa55"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Defs1055"
+
+[[lean_lib]]
+name = "Erdos1055EA"
+
+[[lean_lib]]
+name = "Solution"
